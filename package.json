@@ -1,19 +1,14 @@
 {
-<<<<<<< HEAD
-  "name": "my-nextjs-app",
-=======
   "name": "my-first-next",
->>>>>>> ebda70d95f0ff63e9dcda9df786813a1f785a473
   "version": "0.1.0",
   "private": true,
   "scripts": {
-    "dev": "next dev",
-    "build": "next build",
-    "start": "next start",
+    "dev": "node init && next dev",
+    "build": "node init && next build",
+    "start": "node init && next start",
     "lint": "eslint"
   },
   "dependencies": {
-<<<<<<< HEAD
     "next": "16.1.6",
     "react": "19.2.3",
     "react-dom": "19.2.3"
@@ -24,16 +19,6 @@
     "daisyui": "^5.5.19",
     "eslint": "^9",
     "eslint-config-next": "16.1.6",
-=======
-    "next": "16.0.3",
-    "react": "19.2.0",
-    "react-dom": "19.2.0"
-  },
-  "devDependencies": {
-    "@tailwindcss/postcss": "^4",
-    "eslint": "^9",
-    "eslint-config-next": "16.0.3",
->>>>>>> ebda70d95f0ff63e9dcda9df786813a1f785a473
     "tailwindcss": "^4"
   }
 }
